@@ -1,0 +1,27 @@
+{
+  "name": "irfan-bot-advanced",
+  "version": "1.0.0",
+  "description": "Advanced and stable Facebook Messenger bot using fca-ultimate-edition. Created by IRFAN.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "IRFAN",
+  "license": "MIT",
+  "dependencies": {
+    "fca-ultimate-edition": "git+https://github.com/Irfan430/fca-ultimate-edition.git",
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "moment-timezone": "^0.5.43",
+    "npmlog": "^7.0.1",
+    "path": "^0.12.7",
+    "canvas": "^2.11.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "figlet": "^1.6.0",
+    "gradient-string": "^2.0.2"
+  }
+}

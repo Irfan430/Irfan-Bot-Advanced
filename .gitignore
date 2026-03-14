@@ -1,0 +1,6 @@
+node_modules
+appstate.json
+.env
+database/*.sqlite
+database/*.json
+logs/*.log

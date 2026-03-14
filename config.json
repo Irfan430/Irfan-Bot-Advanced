@@ -1,0 +1,14 @@
+{
+  "PREFIX": "/",
+  "ADMINS": ["100054167013531"],
+  "BOT_NAME": "IRFAN-BOT-ADVANCED",
+  "OWNER_NAME": "IRFAN",
+  "FCA_OPTIONS": {
+    "listenEvents": true,
+    "selfListen": false,
+    "forceLogin": true,
+    "logLevel": "silent",
+    "updatePresence": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36"
+  }
+}
